@@ -1,0 +1,102 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0f172a;
+    color: white;
+  }
+
+h1 {
+  text-align: center;  
+}
+  
+  .container {
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: #1e293b;
+    border-radius: 10px;
+  }
+  
+  form {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  label {
+    margin-top: 15px;
+  }
+  
+  input,
+  select,
+  textarea {
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: 2px solid #ccc;
+    font-size: 1rem;
+  }
+  
+  /* 19. Style first input differently */
+  input:first-of-type {
+    border-radius: 15px;
+  }
+  
+  /* 11. Focus pseudo-class (correct list order) */
+  input:focus,
+  textarea:focus {
+    border-color: dodgerblue;
+    outline: none;
+  }
+  
+  /* 12. Invalid pseudo-class (correct list order) */
+  input:invalid,
+  select:invalid,
+  textarea:invalid {
+    border-color: red;
+  }
+  
+  /* 13. Valid pseudo-class (correct list order) */
+  input:valid,
+  select:valid,
+  textarea:valid {
+    border-color: green;
+  }
+  
+  /* Radio group styling */
+  .radio-group {
+    margin-top: 20px;
+    border: 1px solid #ccc;
+    padding: 15px;
+    border-radius: 8px;
+  }
+  
+  .radio-group input[type="radio"] {
+    margin-right: 5px;
+  }
+  
+  /* 15,16,17. Checked radio styling */
+  .radio-group input[type="radio"]:checked {
+    border-color: limegreen;
+    background-color: limegreen;
+    box-shadow: 0 0 8px limegreen;
+  }
+  
+  /* 18. Change label color when radio checked */
+  .radio-group input[type="radio"]:checked + label {
+    color: limegreen;
+  }
+  
+  /* 14. Button hover */
+  button {
+    margin-top: 20px;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    background-color: royalblue;
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+  }
+  
+  button:hover {
+    background-color: midnightblue;
+  }
